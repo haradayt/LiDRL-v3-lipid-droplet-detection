@@ -30,3 +30,5 @@ Run all cells sequentially to reproduce the results.
 ## Notes
 Due to ethical restrictions, original histopathological images are not publicly available.
 Representative processed data and parameters are included where possible.
+
+- code/Lipid_droplet_distribution_quantification_method_trans.ipynb
